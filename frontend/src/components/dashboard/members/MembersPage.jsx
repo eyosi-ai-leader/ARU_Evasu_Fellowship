@@ -61,7 +61,7 @@ const DEFAULT_FILTERS = {
   departmentId: "",
   // This page is for the current campus students only. Graduates will
   // get their own pages later, so this is fixed and has no filter button.
-  academicStatus: "Student",
+  academicStatus: "",
   batch: "", // "year:3" (3rd year now) or "batch:2017" (started in 2017 E.C.)
   position: "", // "" | small_group_leader | ministry_leader | no_small_group | no_family
   sortBy: "created_at",
