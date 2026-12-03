@@ -65,7 +65,7 @@ function buildNavigation(access) {
 
     items.push(
       {
-        name: "Ministries",
+        name: "Teams & Ministries",
         href: "/dashboard/ministries",
         icon: HeartHandshake,
       },
@@ -117,12 +117,12 @@ function buildNavigation(access) {
       label: "My Ministry",
       items: [
         {
-          name: "My Ministry",
+          name: "My Team & Members",
           href: "/dashboard/ministries",
           icon: HeartHandshake,
         },
         {
-          name: "Ministry Members",
+          name: "Team Members",
           href: "/dashboard/members",
           icon: Users,
         },
@@ -136,7 +136,7 @@ function buildNavigation(access) {
       { name: "My Small Group", href: "/dashboard/my-small-group", icon: Users },
       { name: "My Family", href: "/dashboard/my-family", icon: Home },
       {
-        name: "My Ministry",
+        name: "My Teams",
         href: "/dashboard/my-ministry",
         icon: HeartHandshake,
       },
